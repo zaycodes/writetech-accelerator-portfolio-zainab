@@ -21,6 +21,7 @@ const sidebars = {
   // But you can create a sidebar manually
 
   profileSidebar: [
+    'intro',
     {
       type: 'doc',
       label: 'Overview',
